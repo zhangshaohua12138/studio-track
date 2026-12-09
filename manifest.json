@@ -1,0 +1,26 @@
+{
+  "name": "办事进度查询 · 工作室",
+  "short_name": "办事进度查询",
+  "description": "市民用手机号或业务编号查办理进度，每一步都有时间、承办人和说明；后台看同一张单的时限和临期预警。民生系统演示版。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070A",
+  "theme_color": "#05070A",
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
